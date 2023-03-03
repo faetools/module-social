@@ -2,7 +2,10 @@
 <ul {{ with $.Class }}class="{{ . }}"{{ end }}>
 	{{ range . }}
 	<li>
-		<a href="{{ .followURL }}" aria-label="{{ .name }} link">
+		<a
+			href="{{ .followURL }}"
+			aria-label="{{ .name }} link"
+			target="_blank">
 			<i class="{{ .icon_class }}"></i>
 			{{ if $.AddLabel }}
 			<span class="label">{{ .name }}</span>
