@@ -1,0 +1,6 @@
+title: Example Social Site
+module:
+  imports:
+    - path: github.com/faetools/module-social
+build:
+  writeStats: true
