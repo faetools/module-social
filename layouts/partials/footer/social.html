@@ -4,7 +4,7 @@ input: {{ . }}
 <ul {{ with $.Class }}class="{{ . }}"{{ end }}>
 	{{ range . }}
 	<li>
-		<a href="{{ .followURL }}">
+		<a href="{{ .followURL }}" aria-label="{{ .name }} link">
 			<i class="{{ .icon_class }}"></i>
 			{{ if $.AddLabel }}
 			<span class="label">{{ .name }}</span>
