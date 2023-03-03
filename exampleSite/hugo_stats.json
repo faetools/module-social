@@ -7,12 +7,27 @@
       "head",
       "header",
       "html",
+      "i",
+      "li",
+      "link",
       "meta",
       "p",
       "script",
-      "title"
+      "span",
+      "title",
+      "ul"
     ],
     "classes": [
+      "fa",
+      "fa-facebook",
+      "fa-instagram",
+      "fa-pinterest",
+      "fa-twitter",
+      "fa-users",
+      "fa-youtube",
+      "fab",
+      "label",
+      "social-icons",
       "title"
     ],
     "ids": null

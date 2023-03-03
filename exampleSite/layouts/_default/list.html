@@ -1,0 +1,19 @@
+{{ define "main" }}
+
+<article>
+  {{ .Content }}
+</article>
+
+<p>Footer without config:</p>
+<footer>
+	{{ partial "footer/social" nil }}
+</footer>
+
+<p>Footer with some config:</p>
+<footer>
+	{{ partial "footer/social" (dict
+		"Class" "social-icons"
+		"AddLabel" true) }}
+</footer>
+
+{{ end }}
