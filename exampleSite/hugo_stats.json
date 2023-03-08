@@ -12,6 +12,7 @@
       "link",
       "meta",
       "p",
+      "script",
       "span",
       "title",
       "ul"
@@ -26,7 +27,6 @@
       "fa-twitter",
       "fa-users",
       "fa-youtube",
-      "fab",
       "label",
       "social-icons",
       "title"
