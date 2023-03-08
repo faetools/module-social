@@ -12,14 +12,12 @@
       "link",
       "meta",
       "p",
-      "script",
       "span",
       "title",
       "ul"
     ],
     "classes": [
       "fa",
-      "fa-brands",
       "fa-facebook",
       "fa-instagram",
       "fa-odysee",
@@ -27,6 +25,7 @@
       "fa-twitter",
       "fa-users",
       "fa-youtube",
+      "fab",
       "label",
       "social-icons",
       "title"
