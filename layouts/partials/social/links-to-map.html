@@ -57,6 +57,8 @@
 	{{ else if eq $name "Odysee" }}
 		{{/* prompt user to follow */}}
 		{{ $followURL = printf "https://odysee.com/$/invite/@%s:f" $id }}
+		{{ $icon = "fa-brands fa-odysee" }}
+		{{/*  {{ $icon = "fab fa-odysee" }}  */}}
 	{{ end }}
 
 	{{ $s.Set "id" $id }}
