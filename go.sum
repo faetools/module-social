@@ -1,4 +1,4 @@
-github.com/faetools/font-font-awesome v0.0.0-20230319102735-24233fcbe4e1 h1:XgNYqDbESl5s80soeZvUrluom+71ZcMav1ajOaTTY7A=
-github.com/faetools/font-font-awesome v0.0.0-20230319102735-24233fcbe4e1/go.mod h1:AP0ks7k1afDDQrDdit6FwHA39wAqWBRroBOTMLeBIlg=
-github.com/faetools/module-css-bundler v0.0.0-20230317161232-14c9c5cfcf7f h1:p+N3rcAz3oQw3iMr7At5/4b3xjDbCnnZ8QGiwC+DJ+U=
-github.com/faetools/module-css-bundler v0.0.0-20230317161232-14c9c5cfcf7f/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
+github.com/faetools/font-font-awesome v0.0.0-20230321133244-5472cc09cdce h1:9VJrjr/ktOvyPIDKbcpP7iXWYLdtL/xg3Q7hMI0rm38=
+github.com/faetools/font-font-awesome v0.0.0-20230321133244-5472cc09cdce/go.mod h1:Z0Mm7PAa24onPNnYpW8z0e6sToe5RHOc0MHKGjfohFM=
+github.com/faetools/module-css-bundler v0.0.0-20230321131533-d41abf8dd3c0 h1:SltSBghrDpFJjpRiLtVKW1FKBYTZJ/biMtLqLtkw1rw=
+github.com/faetools/module-css-bundler v0.0.0-20230321131533-d41abf8dd3c0/go.mod h1:OHlXHDVSwAnDaIvg8L4EFzMBk6TC8tO7E0AJW7tHyEs=
