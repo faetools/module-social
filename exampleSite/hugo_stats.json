@@ -12,6 +12,7 @@
       "link",
       "meta",
       "p",
+      "script",
       "span",
       "title",
       "ul"
@@ -22,6 +23,7 @@
       "fa-instagram",
       "fa-odysee",
       "fa-pinterest",
+      "fa-telegram",
       "fa-twitter",
       "fa-users",
       "fa-youtube",
