@@ -1,2 +1,2 @@
-# github.com/faetools/module-css-bundler v0.0.0-20231109191516-f0587cdbe30c
-# github.com/faetools/font-font-awesome v0.0.0-20231109191718-29e1aa628290
+# github.com/faetools/module-css-bundler v0.0.0-20231128153613-4d2e1eef0ae6
+# github.com/faetools/font-font-awesome v0.0.0-20231128153755-cddc522ab4ed
