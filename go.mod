@@ -1,8 +1,8 @@
 module github.com/faetools/module-social
 
-go 1.21.5
+go 1.22.0
 
 require (
-	github.com/faetools/font-font-awesome v0.0.0-20240113161621-27ce86fcaf59 // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20231219154506-0b5ea8b7a005 // indirect
+	github.com/faetools/font-font-awesome v0.0.0-20240306145328-483db0e3b6ca // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20240306145130-8c5ebbc6f563 // indirect
 )
