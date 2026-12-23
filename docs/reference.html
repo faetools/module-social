@@ -1,0 +1,52 @@
+<!-- raw HTML omitted -->
+<h1>Reference</h1>
+<p>The partials, shortcodes and render hooks of <code>github.com/faetools/module-social</code>, as their contracts document them.</p>
+<h2>Partials</h2>
+<ul>
+<li><a href="#footersocial">footer/social</a> renders the site's social links in order, as a list of icons, each opening the link's follow URL in a new tab, with its name as a label where AddLabel.</li>
+<li><a href="#getsocial">get/social</a> returns the site's social links, its social parameter, as social/links-to-map maps them, or an empty list where it has none.</li>
+<li><a href="#sociallinks-to-map">social/links-to-map</a> returns a map of the social media links it is given: links, the list as given; byWeight, a map for each link, in the list's order; and each of those maps again under its service's name, as named and in lower case.</li>
+</ul>
+<h3>footer/social</h3>
+<p>footer/social renders the site's social links in order, as a list of icons,
+each opening the link's follow URL in a new tab, with its name as a label
+where AddLabel. Class is the list's class.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Class</code></td>
+<td><code>string</code>, optional</td>
+</tr>
+<tr>
+<td><code>AddLabel</code></td>
+<td><code>bool</code>, optional</td>
+</tr>
+</tbody>
+</table>
+<p>Defined in <a href="../layouts/partials/footer/social.html"><code>layouts/partials/footer/social.html</code></a>.</p>
+<h3>get/social</h3>
+<p>get/social returns the site's social links, its social parameter, as
+social/links-to-map maps them, or an empty list where it has none.</p>
+<p>Takes nothing.</p>
+<p>Returns <code>any</code>.</p>
+<p>Defined in <a href="../layouts/partials/get/social.html"><code>layouts/partials/get/social.html</code></a>.</p>
+<h3>social/links-to-map</h3>
+<p>social/links-to-map returns a map of the social media links it is given:
+links, the list as given; byWeight, a map for each link, in the list's
+order; and each of those maps again under its service's name, as named and
+in lower case. Each map holds link; id, the last part of the link's path
+without a leading @; name, the service's, from the link's host; icon_class,
+its Font Awesome classes; weight, its place in the list from 1; and
+followURL, the link, or for YouTube, Twitter and Odysee one that asks to
+subscribe or follow.</p>
+<p>TODO: email (mailto:) and phone (tel:) links, and a smart implementation of
+WhatsApp, which warns for now.</p>
+<p>Takes <code>[]any</code> as its dot.</p>
+<p>Returns <code>map[string]any</code>.</p>
+<p>Defined in <a href="../layouts/partials/social/links-to-map.html"><code>layouts/partials/social/links-to-map.html</code></a>.</p>
