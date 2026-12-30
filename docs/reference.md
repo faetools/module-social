@@ -42,10 +42,8 @@ in lower case. Each map holds link; id, the last part of the link's path
 without a leading @; name, the service's, from the link's host; icon_class,
 its Font Awesome classes; weight, its place in the list from 1; and
 followURL, the link, or for YouTube, Twitter and Odysee one that asks to
-subscribe or follow.
-
-TODO: email (mailto:) and phone (tel:) links, and a smart implementation of
-WhatsApp, which warns for now.
+subscribe or follow. It warns of a WhatsApp link, which it does not add a
+message to yet.
 
 Takes `[]any` as its dot.
 
