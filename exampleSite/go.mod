@@ -5,7 +5,7 @@ go 1.23.2
 replace github.com/faetools/module-social => ../
 
 require (
-	github.com/faetools/font-font-awesome v0.0.0-20261231110510-dd8d9eb6fe79 // indirect
-	github.com/faetools/module-css-bundler v0.0.0-20261231110234-88d1fd9d57f0 // indirect
+	github.com/faetools/font-font-awesome v0.0.0-20261231170357-424d90fe2fea // indirect
+	github.com/faetools/module-css-bundler v0.0.0-20261231170310-7e53763c1560 // indirect
 	github.com/faetools/module-social v0.0.0-20230606175944-7112aebbaae9 // indirect
 )
